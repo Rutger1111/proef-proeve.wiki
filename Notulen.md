@@ -9,12 +9,16 @@ standdown:
 donderdag 13:
 standup:
 standdown:
-maandag 17:
+maandag 24:
 standup:
 standdown:
-dinsdag 18:
+dinsdag 25:
 standup:
 standdown:
+woensdag 26:
+standup:
+standdown:
+donderdag 27:
 # Sprint Reviews
 donderdag 13 feb:
 donderdag 27 feb:
