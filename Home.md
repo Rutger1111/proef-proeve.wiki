@@ -1,7 +1,4 @@
-[test](https://github.com/Rutger1111/proef-proeve/wiki/Code-Conventions)
-Welcome to the proef-proeve wiki!
-##
-#Omschrijving game:
+# Omschrijving game:
 het is een dress up game, waar een outfit word gemaakt door een AI. De samengestelde outfit krijg je voor een korte periode te zien, vervolgens moet je de outfit proberen na te maken binnen een bepaalde tijd en hoe dichterbij je bij de juiste outfit zit hoe meer punten je krijgt.
 
 # Agile Planning:
