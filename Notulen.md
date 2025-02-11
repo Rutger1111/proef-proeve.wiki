@@ -3,7 +3,7 @@
 elke maandag tot donderdag
 # Sprint refinements
 # Daily scrums
-dinsdag 11:
+# dinsdag 11:
 standup:
 Developers zullen werken aan de concept Game vandaag. 
 Rutger: Gaat werken aan dat er een voorbeeld outfit woord laten zien.
