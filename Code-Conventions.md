@@ -1,5 +1,6 @@
 # Code Conventions
 * comments in je text.
+* zoveel mogelijk in functies
 * voids PascalCase
 * interfaces PascalCase en beginnen met I
 * variablen camelCase
