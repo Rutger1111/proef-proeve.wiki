@@ -5,6 +5,17 @@ elke maandag tot donderdag
 # Daily scrums
 dinsdag 11:
 standup:
+Developers zullen werken aan de concept Game vandaag. 
+Rutger: Gaat werken aan dat er een voorbeeld outfit woord laten zien.
+Ruben: Gaat werken aan option om de Character outfits aan de doen.
+Renzo: Gaat werken aan timer en score.
+
+Artist zullen werken aan de concepts vandaag. 
+Eleonora: 5 character design
+Floor: 5 splashscreen
+Ian; color pallette maken
+Ly: 5 eviroment concepts maken 
+
 standdown:
 donderdag 13:
 standup:
