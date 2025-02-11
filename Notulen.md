@@ -17,6 +17,29 @@ Ian; color pallette maken
 Ly: 5 eviroment concepts maken 
 
 standdown:
+Renzo
+een timer gemaakt die aftelt
+een score gemaakt die je op het scherm ziet
+een basic menu gemaakt
+Rutgar geholpen
+
+Rutger
+randomizer met scriptable objects
+renzo geholpen
+
+Floor
+Splashscreen + concepten
+
+Ly
+Achtergrond concepten gemaakt
+Bestanden ingevuld
+
+Eleonora
+Character design
+
+Ian
+kleuren voor de game
+Moodboards
 donderdag 13:
 standup:
 standdown:
