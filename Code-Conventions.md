@@ -7,3 +7,4 @@
 * ClassNamen duidelijke naam voor wat het doet
 * Classes zo klein mogelijk en singelresponsiblity aanhouden
 * private variables met _variable
+* functies met pascalcase
