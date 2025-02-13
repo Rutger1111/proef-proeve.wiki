@@ -51,6 +51,18 @@ standup:
 standdown:
 woensdag 26:
 standup:
+Donderdag 13/02/2025 Game Artists
+
+Ian: Mock-up scene, eventueel kleding maken
+Ly: Blockout, belangrijke informatie zoeken voor school
+Eleonora: Kleding schetsen/style guide maken
+Floor: Uitwerken Titlescreen 
+
+Donderdag 13/02/2025 Game Developers
+
+Rutger: Rubens werk overnemen (kleding stukken kunnen kiezen in de game)
+Renzo: Rutger Helpen
+
 standdown:
 donderdag 27:
 # Sprint Reviews
