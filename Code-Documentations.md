@@ -10,8 +10,10 @@ Daarnaast is het ook een handige overzicht en kun je snel dingen opzoeken. Daard
 
 En als laatste motivatie. 
 Wanneer je niet weet hoe en wat je dingen moet doen is er minder motivatie
-
-# AiDresser
+# Dress System
+## AiDresser script
 * ChooseDress(){}roept de voor elke wardrobe de ChooseCloth aan
 * ChooseCloth zet de texture als de output van functie wardrobe.ChooseCloth()
-
+## Wardrobe : scriptableObject
+* + List<Cloth>
+* Choose(){} kiest een random cloth
