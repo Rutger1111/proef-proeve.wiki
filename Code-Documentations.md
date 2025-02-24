@@ -15,5 +15,5 @@ Wanneer je niet weet hoe en wat je dingen moet doen is er minder motivatie
 * ChooseDress(){}roept de voor elke wardrobe de ChooseCloth aan
 * ChooseCloth zet de texture als de output van functie wardrobe.ChooseCloth()
 ## Wardrobe : scriptableObject
-* + List<Cloth>
++ List clothList
 * Choose(){} kiest een random cloth
