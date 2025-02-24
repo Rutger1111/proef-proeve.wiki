@@ -1,5 +1,12 @@
 # welkom bij code documentations
 Hier schrijf je kort wat elke functie in je script doet bijvoorbeeld:
 ## choosecommand : ICommand
-Invoke(){}: roept choosRandomCommand aan
-ChoosRandomCommand(){} kiest random command uit lijst en roept daar de invoke aan
+* Invoke(){}: roept choosRandomCommand aan
+* ChoosRandomCommand(){} kiest random command uit lijst en roept daar de invoke aan
+## Waarom moet dit
+Dit gaan we aanhouden omdat bij ruben ik merkte dat hij eigenlijk niet wist wat er al was om te gebruiken. In zijn geval de aidresser script, waardoor hij al bezig was met een bouwen. Dat is niet handig.
+
+Daarnaast is het ook een handige overzicht en kun je snel dingen opzoeken. Daardoor minder vragen en meer productiviteit.
+
+En als laatste motivatie. 
+Wanneer je niet weet hoe en wat je dingen moet doen is er minder motivatie
