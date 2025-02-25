@@ -9,3 +9,5 @@
 # Git Uitleg
 * Commit: legt veranderingen klaar voor uploaden
 * push: upload wat er gecommit is
+* Fetch en pull: download alle data van github
+* pull requests: een aanvraag om je veranderingen op de main branch te zetten. kan ook om van branch naar branch te zetten.
