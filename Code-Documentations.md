@@ -1,4 +1,4 @@
-# welkom bij code documentations
+# Welkom bij code documentations
 Hier schrijf je kort wat elke functie in je script doet bijvoorbeeld:
 ## choosecommand : ICommand
 * Invoke(){}: roept choosRandomCommand aan
