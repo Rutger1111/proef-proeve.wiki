@@ -1,6 +1,11 @@
+# Git Conventions
 * Commits: Zorg ervoor dat de commit-berichten duidelijk zijn. Gebruik geen willekeurige tekst, maar geef een korte beschrijving, zoals "Bug fixed".
 * Beschrijving: Leg uit wat je hebt gewijzigd. Super gedetailleerd hoeft niet, maar zorg wel voor voldoende informatie.
 * Branches: Maak voor elke mechanic een aparte branch. Art-wijzigingen mogen alleen worden doorgevoerd als dit is besproken met de groep.
 * Pull requests: Wanneer je klaar bent met een mechanic, wijziging of fix, maak dan een pull request aan. Vraag om hulp als je niet weet hoe.
 * Code review (voor developers only): Zodra je klaar bent, controleert de Git "master" je code. Deze wordt vervolgens doorgevoerd of teruggestuurd voor aanpassingen.
 * Documentatie: Houd de documentatie goed bij.
+
+# Git Uitleg
+Commit: legt veranderingen klaar voor uploaden
+push: upload wat er gecommit is
