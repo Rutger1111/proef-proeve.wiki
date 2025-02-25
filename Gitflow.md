@@ -7,5 +7,5 @@
 * Documentatie: Houd de documentatie goed bij.
 
 # Git Uitleg
-Commit: legt veranderingen klaar voor uploaden
-push: upload wat er gecommit is
+* Commit: legt veranderingen klaar voor uploaden
+* push: upload wat er gecommit is
