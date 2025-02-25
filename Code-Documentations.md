@@ -17,3 +17,5 @@ Wanneer je niet weet hoe en wat je dingen moet doen is er minder motivatie
 ## Wardrobe : scriptableObject
 + List clothList
 * Choose(){} kiest een random cloth
+## Cloth : scriptableObject
++
