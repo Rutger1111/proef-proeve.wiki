@@ -19,3 +19,4 @@ Wanneer je niet weet hoe en wat je dingen moet doen is er minder motivatie
 * Choose(){} kiest een random cloth
 ## Cloth : scriptableObject
 +
+[] 
