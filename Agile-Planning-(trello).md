@@ -43,3 +43,4 @@ Aan het einde van de retrospective stellen we de nieuwe sprint backlog samen op 
 - De **feedback van de klant**  
 
 Op basis van de sprint backlog maken we To-Do’s, zodat iedereen duidelijk kan zien welke taken gedaan moeten worden en samenwerking eenvoudiger wordt.  
+(+)
