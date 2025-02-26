@@ -1,5 +1,7 @@
 # Git Conventions
-* Commits: Zorg ervoor dat de commit-berichten duidelijk zijn. Gebruik geen willekeurige tekst, maar geef een korte beschrijving, zoals "Bug fixed" en wat je hebt verandert zoals "heb gefixed dat je bullet nou ook naar vooren schiet".
+* Commits: Zorg ervoor dat commit-berichten duidelijk en beschrijvend zijn. Vermijd vage of willekeurige teksten. Een goed commit-bericht bevat een korte, relevante titel zoals:
+✅ "Fix: Kogels schieten nu correct naar voren"
+Daarnaast is het handig om in de beschrijving kort toe te lichten wat er precies is aangepast..
 
 ![](https://github.com/user-attachments/assets/774cc51e-c555-4bd7-b68c-32a2f9edaf48)
 
