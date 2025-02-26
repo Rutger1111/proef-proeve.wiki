@@ -1,5 +1,6 @@
 # Git Conventions
-Commits: Zorg ervoor dat commit-berichten duidelijk en beschrijvend zijn. Vermijd vage of willekeurige teksten. Een goed commit-bericht bevat een korte, relevante titel zoals:
+## Commits
+Zorg ervoor dat commit-berichten duidelijk en beschrijvend zijn. Vermijd vage of willekeurige teksten. Een goed commit-bericht bevat een korte, relevante titel zoals:
 
 ✅ "Fix: Kogels schieten nu correct naar voren"
 
