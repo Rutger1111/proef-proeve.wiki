@@ -6,7 +6,7 @@ Zorg ervoor dat commit-berichten duidelijk en beschrijvend zijn. Vermijd vage of
 
 Daarnaast is het handig om in de beschrijving kort toe te lichten wat er precies is aangepast..
 
-![](https://github.com/user-attachments/assets/774cc51e-c555-4bd7-b68c-32a2f9edaf48)
+![Screenshot 2025-02-26 145910](https://github.com/user-attachments/assets/76fffe9c-e698-4a72-91af-0c6b8312e965)
 
 
 
