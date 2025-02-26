@@ -11,7 +11,8 @@ Daarnaast is het handig om in de beschrijving kort toe te lichten wat er precies
 
 ##  Branches
 
-Maak voor elke mechanic een aparte branch. Art-wijzigingen mogen alleen worden doorgevoerd als dit is besproken met de groep.
+* Maak voor elke mechanic of feature een aparte branch.
+* Art-wijzigingen mogen alleen worden doorgevoerd na overleg met het team.
 
 ##  Pull requests
 
