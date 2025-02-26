@@ -1,1 +1,8 @@
-ll
+# Rollen:
+* Scrum master: Rutger van de Laar
+* git master: we hebben genoeg communicatie om het niet te hoeven voor nu
+* Documentation master: Ruben Kossen
+* Game designer: Renzo Remer
+# Code
+## Systemen
+* maak klassen diagram voor jezelf duidelijk maken hoe het in elkaar gaat zitten, dus goed nadenken over de structuur van systeem dus ga je interfaces, abstract classes of een singelton alles bedenken uitwerken en daarna maken.
