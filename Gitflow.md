@@ -12,7 +12,12 @@ Daarnaast is het handig om in de beschrijving kort toe te lichten wat er precies
 ##  Branches
 
 * Maak voor elke mechanic of feature een aparte branch.
+
+![Screenshot 2025-02-26 150832](https://github.com/user-attachments/assets/26ec1c29-b82b-4eec-b8a5-030e5c35dcc4)
+
 * Art-wijzigingen mogen alleen worden doorgevoerd na overleg met het team.
+
+
 
 # Git Uitleg
 
