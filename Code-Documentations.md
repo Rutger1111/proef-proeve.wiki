@@ -25,4 +25,5 @@ Wanneer je niet weet hoe en wat je dingen moet doen is er minder motivatie
 ## WardrobeInstantiator
 + List wardrobe
 * buttonInstantiate() instantieert elke button voor de kleren te kiezen
-
+## ClothingSettings
+* 
