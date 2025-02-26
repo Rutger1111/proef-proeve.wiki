@@ -7,7 +7,8 @@
 
 ## Methoden
 
-we gebruiken pascalcase voor 
+we gebruiken pascalcase voor functions en voids 
+
 * functions 
 
 ![Screenshot 2025-02-26 153741](https://github.com/user-attachments/assets/328eb80e-a042-4dc7-b207-882723852ebb)
