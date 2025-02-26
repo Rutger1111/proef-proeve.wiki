@@ -15,7 +15,7 @@ hier staat hoe de game werkt en alle functionaliteit.
 
 # Git flow
 hier staat hoe we onze git organiseren en netjes houden.
-
+https://github.com/Rutger1111/proef-proeve/wiki/Gitflow
 # Notulen
 hier houden we alles bij.
 
