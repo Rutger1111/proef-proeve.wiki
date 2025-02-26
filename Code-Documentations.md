@@ -26,3 +26,13 @@ Wanneer je niet weet hoe en wat je dingen moet doen is er minder motivatie
 + List wardrobe
 * buttonInstantiate() instantieert elke button voor de kleren te kiezen
 
+# Eneny AI
+## ICommand 
+* is een interface met invoke.
+## ChooseCommand
+* List Commands
+* Invoke() invoked een random command uit de lijst commands
+## ChooseNext
+Invoke() 60 procent kans om richting de juiste te gaan en 40 om de verkeerde kant op te gaan
+## EnemyAI
+Invoke() invokes ChooseCommand
