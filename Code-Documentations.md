@@ -22,3 +22,7 @@ Wanneer je niet weet hoe en wat je dingen moet doen is er minder motivatie
 + int id
 + EStyles styles
 + EClothes clothKinds
+## WardrobeInstantiator
++ List wardrobe
+* buttonInstantiate() instantieert elke button voor de kleren te kiezen
+
