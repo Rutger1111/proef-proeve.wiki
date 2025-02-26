@@ -14,20 +14,12 @@ Daarnaast is het handig om in de beschrijving kort toe te lichten wat er precies
 * Maak voor elke mechanic of feature een aparte branch.
 * Art-wijzigingen mogen alleen worden doorgevoerd na overleg met het team.
 
-##  Pull requests
-
-Wanneer je klaar bent met een mechanic, wijziging of fix, maak dan een pull request aan. Vraag om hulp als je niet weet hoe.
-
-##  Code review (voor developers only)
-
-Zodra je klaar bent, controleert de Git "master" je code. Deze wordt vervolgens doorgevoerd of teruggestuurd voor aanpassingen.
-
-##  Documentatie 
-
-Houd de documentatie goed bij.
-
 # Git Uitleg
-* Commit: legt veranderingen klaar voor uploaden
-* push: upload wat er gecommit is
-* Fetch en pull: download alle data van github
-* pull requests: een aanvraag om je veranderingen op de main branch te zetten. kan ook om van branch naar branch te zetten.
+
+* Basiscommando’s:
+* Commit: Bereidt wijzigingen voor om geüpload te worden.
+* Push: Uploadt de gecommitte wijzigingen naar GitHub.
+* Fetch & Pull: Downloadt de nieuwste wijzigingen van GitHub.
+* Pull Request: Een aanvraag om je wijzigingen samen te voegen met de main branch of een andere branch.
+
+Met deze richtlijnen blijft de codebase overzichtelijk en efficiënt voor het hele team!
