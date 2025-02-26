@@ -1,5 +1,5 @@
 # Git Conventions
-* Commits: Zorg ervoor dat de commit-berichten duidelijk zijn. Gebruik geen willekeurige tekst, maar geef een korte beschrijving, zoals "Bug fixed".
+* Commits: Zorg ervoor dat de commit-berichten duidelijk zijn. Gebruik geen willekeurige tekst, maar geef een korte beschrijving, zoals "Bug fixed" en wat je hebt verandert zoals "heb gefixed dat je bullet nou ook naar vooren schiet".
 * Beschrijving: Leg uit wat je hebt gewijzigd. Super gedetailleerd hoeft niet, maar zorg wel voor voldoende informatie.
 * Branches: Maak voor elke mechanic een aparte branch. Art-wijzigingen mogen alleen worden doorgevoerd als dit is besproken met de groep.
 * Pull requests: Wanneer je klaar bent met een mechanic, wijziging of fix, maak dan een pull request aan. Vraag om hulp als je niet weet hoe.
