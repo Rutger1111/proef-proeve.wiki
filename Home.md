@@ -17,6 +17,8 @@ hier documenteren we alles.
 # Functioneel ontwerp
 hier staat hoe de game werkt en alle functionaliteit.
 
+[Here](https://github.com/Rutger1111/proef-proeve/wiki/Functioneel-Ontwerp)
+
 # Git flow
 [Here](https://github.com/Rutger1111/proef-proeve/wiki/Gitflow)
 # Notulen
