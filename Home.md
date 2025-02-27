@@ -9,6 +9,8 @@ hier staat hoe de trello in elkaar zit.
 # Code convention
 hier staat hoe we onze benamingen doen voor coderen.
 
+[Here](https://github.com/Rutger1111/proef-proeve/wiki/Code-Conventions)
+
 # Documentatie
 hier documenteren we alles.
 
