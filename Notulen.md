@@ -1,75 +1,44 @@
+# Sprint Planning en Evaluatie
 
-# Sprint planningen
-elke maandag tot donderdag
-# Sprint refinements
-# Daily scrums
-# dinsdag 11:
-standup:
-Developers zullen werken aan de concept Game vandaag. 
-Rutger: Gaat werken aan dat er een voorbeeld outfit woord laten zien.
-Ruben: Gaat werken aan option om de Character outfits aan de doen.
-Renzo: Gaat werken aan timer en score.
+We plannen onze volgende sprint na de laatste sprint review, die meestal op vrijdagen plaatsvindt. Tijdens deze review evalueren we samen met de leidinggevende wat er goed is gegaan en wat er verbeterd kan worden. Direct na de sprint review houden we een retrospective, zodat alles nog vers in ons geheugen zit.
 
-Artist zullen werken aan de concepts vandaag. 
-Eleonora: 5 character design
-Floor: 5 splashscreen
-Ian; color pallette maken
-Ly: 5 eviroment concepts maken 
+Na het weekend verfijnen we de sprint-to-do's, zodat we met een frisse blik kunnen bepalen wat haalbaar is en wat niet. Dit helpt ons om efficiënter te werken en realistische doelen te stellen voor de komende sprint.
 
-standdown:
-Renzo
-een timer gemaakt die aftelt
-een score gemaakt die je op het scherm ziet
-een basic menu gemaakt
-Rutgar geholpen
+# Daily Scrums
 
-Rutger
-randomizer met scriptable objects
-renzo geholpen
+Daily stand up scrums vinden elke dag plaats om 09:15, stand downs doen we elke dag rond 15:45.
+Hier onder staan 2 voorbeeld scrums.
 
-Floor
-Splashscreen + concepten
+### Stand-up:
 
-Ly
-Achtergrond concepten gemaakt
-Bestanden ingevuld
+Developers werken vandaag aan de conceptgame:
 
-Eleonora
-Character design
+* **Rutger:** Werkt aan het tonen van een voorbeeldoutfit.
 
-Ian
-kleuren voor de game
-Moodboards
-donderdag 13:
-standup:
-standdown:
-maandag 24:
-standup:
-standdown:
-dinsdag 25:
-standup:
-standdown:
-woensdag 26:
-standup:
-Donderdag 13/02/2025 Game Artists
+* **Ruben:** Werkt aan de optie om outfits aan en uit te trekken.
 
-Ian: Mock-up scene, eventueel kleding maken
-Ly: Blockout, belangrijke informatie zoeken voor school
-Eleonora: Kleding schetsen/style guide maken
-Floor: Uitwerken Titlescreen 
+* **Renzo:** Werkt aan de timer en score.
 
-Donderdag 13/02/2025 Game Developers
+Artists werken vandaag aan concepten:
 
-Rutger: Rubens werk overnemen (kleding stukken kunnen kiezen in de game)
-Renzo: Rutger Helpen
+* **Eleonora:** 5 character designs.
 
-standdown:
-donderdag 27:
-# Sprint Reviews
-donderdag 13 feb:
-donderdag 27 feb:
-donderdag 6 maart:
-# Sprint Retrospectives
-donderdag 13 feb:
-donderdag 27 feb:
-donderdag 6 maart:
+* **Floor:** 5 splashscreens.
+
+* **Ian:** Kleurenpalet maken.
+
+* **Ly:** 5 environment concepts maken.
+
+### Stand-down:
+
+* **Renzo:** Timer gemaakt die aftelt, score weergegeven op het scherm, basis menu gemaakt en Rutger geholpen.
+
+* **Rutger:** Randomizer gemaakt met scriptable objects en Renzo geholpen.
+
+* **Floor:** Splashscreen en concepten gemaakt.
+
+* **Ly:** Achtergrondconcepten gemaakt en Bestanden ingevuld.
+
+* **Eleonora:** Character designs uitgewerkt.
+
+* **Ian:** Kleurenpalet voor de game gemaakt en moodboards samengesteld.
