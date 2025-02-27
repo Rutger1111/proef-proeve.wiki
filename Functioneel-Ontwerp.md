@@ -1,31 +1,35 @@
 # Functioneel Ontwerp
 
-# Dress Up Game
-Het spel combineert snelle reflexen met modieuze keuzes. De speler moet outfits kopiëren binnen een beperkt tijdsframe om punten te scoren en een zo hoog mogelijke highscore te halen.
+# Dress-Up Game
+Deze game combineert snelle reflexen met modieuze keuzes. De speler moet binnen een beperkte tijd een voorbeeldoutfit zo nauwkeurig mogelijk namaken om punten te scoren en een highscore te behalen.
 
-Gameplay Loop:
-Start van de Ronde:
+Gameplay Loop
+1. Start van de Ronde
+* Een voorbeeldoutfit wordt kort weergegeven (3-5 seconden).
+2. Kleding Selecteren
 
-Een voorbeeldoutfit wordt kort getoond (bijvoorbeeld 3-5 seconden).
-Kleding Selecteren:
+De speler kiest items uit vier kledingcategorieën:
+* T-shirt
+* Broek
+* Schoenen
+* Haar
 
-De speler kiest items uit 4 kledingcategorieën:
-T-shirt
-Broek
-Schoenen
-Pet
-De speler heeft een beperkte tijd om de outfit na te maken.
-Punten en Feedback:
+Er is een beperkte tijd om de outfit correct samen te stellen.
 
-Punten worden toegekend op basis van hoe nauwkeurig de outfit overeenkomt met het voorbeeld.
-Bonuspunten bij perfecte overeenkomsten.
-Eventuele visuele en audio-feedback om de speler te motiveren.
-Uitdaging Toename:
+3. Punten en Feedback
 
-Naarmate de speler hoger scoort:
-Kortere tijd om outfits te kopiëren.
-Complexere voorbeeldoutfits met meerdere kleuren en patronen.
-Meer afleidingen of beperkingen in de kledingkeuze.
-Highscore:
+Punten worden toegekend op basis van de nauwkeurigheid van de outfit.
 
-Het doel is een zo hoog mogelijke score te halen voordat de tijd op is of een fout wordt gemaakt.
+Perfecte overeenkomsten leveren bonuspunten op.
+
+Visuele en audio-feedback motiveert de speler.
+
+4. Toenemende Uitdaging
+
+Naarmate de speler hoger scoort, wordt het spel uitdagender:
+
+Minder tijd om outfits te kopiëren.
+Complexere outfits met meerdere kleuren en patronen.
+Extra afleidingen of beperkingen in de kledingkeuze.
+5. Highscore
+Het doel is om een zo hoog mogelijke score te behalen voordat de tijd op is of een fout wordt gemaakt.
