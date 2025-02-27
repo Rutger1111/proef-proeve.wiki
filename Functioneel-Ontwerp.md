@@ -1,35 +1,44 @@
-# Functioneel Ontwerp
+# Functioneel Ontwerp - Dress-Up Game
 
-# Dress-Up Game
-Deze game combineert snelle reflexen met modieuze keuzes. De speler moet binnen een beperkte tijd een voorbeeldoutfit zo nauwkeurig mogelijk namaken om punten te scoren en een highscore te behalen.
+## Overzicht
+De Dress-Up Game biedt spelers de mogelijkheid om verschillende kledingstukken te kiezen, waardoor het uiterlijk van hun personage verandert. De gameplay vindt plaats in een 3D-wereld, terwijl het personage zelf 2D is, wat zorgt voor een unieke visuele stijl.
 
-Gameplay Loop
-1. Start van de Ronde
-* Een voorbeeldoutfit wordt kort weergegeven (3-5 seconden).
-2. Kleding Selecteren
+Bij aanvang van het spel krijgt de speler een voorbeeldmodel dat nagemaakt moet worden. Er zijn twee gamemodes:
 
-De speler kiest items uit vier kledingcategorieën:
-* T-shirt
-* Broek
-* Schoenen
-* Haar
+* **Casual Mode (Singleplayer)** – De speler speelt in een ontspannen omgeving.
+* **Competitieve Mode (Tegen AI)** – De speler strijdt tegen een AI, en degene met de meeste punten wint.
 
-Er is een beperkte tijd om de outfit correct samen te stellen.
+De game combineert snelle reflexen met modieuze keuzes, waarbij de speler binnen een beperkte tijd een outfit moet kopiëren om punten te scoren en een highscore te behalen.
 
-3. Punten en Feedback
+## Gameplay Loop
+###  **1. Start van de Ronde**
 
-Punten worden toegekend op basis van de nauwkeurigheid van de outfit.
+Een voorbeeldoutfit wordt kort weergegeven (3-5 seconden).
 
-Perfecte overeenkomsten leveren bonuspunten op.
+###  **2. Kleding Selecteren**
 
-Visuele en audio-feedback motiveert de speler.
+De speler kiest uit vier kledingcategorieën:
 
-4. Toenemende Uitdaging
+* **T-shirt**
+* **Broek**
+* **Schoenen**
+* **Haar**
 
-Naarmate de speler hoger scoort, wordt het spel uitdagender:
+De outfit moet binnen een beperkte tijd correct worden samengesteld.
 
-Minder tijd om outfits te kopiëren.
-Complexere outfits met meerdere kleuren en patronen.
-Extra afleidingen of beperkingen in de kledingkeuze.
-5. Highscore
+### **3. Punten en Feedback**
+
+* Punten worden toegekend op basis van hoe nauwkeurig de outfit overeenkomt met het voorbeeld.
+* Perfecte matches leveren bonuspunten op.
+* Visuele en auditieve feedback motiveert de speler en maakt duidelijk welke onderdelen goed of fout zijn.
+
+### **4. Toenemende Uitdaging**
+Naarmate de speler beter presteert, wordt de game moeilijker:
+
+**Minder tijd** om de outfit samen te stellen.
+**Complexere outfits**, inclusief meerdere kleuren en patronen.
+**Extra afleidingen of beperkingen**, zoals een beperkt aantal beschikbare kledingstukken.
+
+### **5. Highscore**
+
 Het doel is om een zo hoog mogelijke score te behalen voordat de tijd op is of een fout wordt gemaakt.
