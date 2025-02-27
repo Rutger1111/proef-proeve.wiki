@@ -3,8 +3,6 @@
 * Gebruik duidelijke en consistente comments om je code begrijpelijk te houden.
 * Schrijf zoveel mogelijk herbruikbare functies om duplicatie te voorkomen.
 
-## Naamgevingsconventies
-
 ## Methoden
 
 we gebruiken pascalcase voor functions en voids 
