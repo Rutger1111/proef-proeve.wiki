@@ -22,15 +22,15 @@ we gebruiken pascalcase voor functions en voids
 
 ![Screenshot 2025-02-26 154049](https://github.com/user-attachments/assets/52672e9f-2d21-42b1-8a35-2e8c68e58a12)
 
-## Klassen
-
-Duidelijke en beschrijvende naam zoals GameManager, InventorySystem.
-
 ## Private variabelen
 
 maak private variables een underscore.
 
 ![Screenshot 2025-02-26 154254](https://github.com/user-attachments/assets/972ffd54-5815-442f-acc8-1f59809d70c1)
+
+## Klassen
+
+Duidelijke en beschrijvende naam zoals GameManager, InventorySystem.
 
 ## Bestandsnaam Conventies
 
