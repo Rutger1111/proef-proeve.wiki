@@ -36,7 +36,9 @@ De outfit moet binnen een beperkte tijd correct worden samengesteld.
 Naarmate de speler beter presteert, wordt de game moeilijker:
 
 **Minder tijd** om de outfit samen te stellen.
+
 **Complexere outfits**, inclusief meerdere kleuren en patronen.
+
 **Extra afleidingen of beperkingen**, zoals een beperkt aantal beschikbare kledingstukken.
 
 ### **5. Highscore**
