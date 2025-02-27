@@ -25,7 +25,7 @@ Hier staat hoe de game werkt en alle functionaliteit.
 
 # Git flow
 
-Hier staat hoe we om gaan met github.
+Hier staat hoe we om gaan met github en een korte uitleg over git.
 
 [Here](https://github.com/Rutger1111/proef-proeve/wiki/Gitflow)
 
