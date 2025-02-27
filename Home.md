@@ -12,7 +12,10 @@ Hier staat hoe we onze benamingen doen voor coderen.
 [Here](https://github.com/Rutger1111/proef-proeve/wiki/Code-Conventions)
 
 # Documentatie
+
 Hier documenteren we alles.
+
+[Here](https://github.com/Rutger1111/proef-proeve/wiki/Documentatie)
 
 # Functioneel ontwerp
 
@@ -29,6 +32,8 @@ Hier staat hoe we om gaan met github.
 # Notulen
 
 Hier houden we alles bij.
+
+[Here](https://github.com/Rutger1111/proef-proeve/wiki/Notulen)
 
 # Pipeline
 
