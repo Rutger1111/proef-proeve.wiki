@@ -27,11 +27,3 @@ we gebruiken pascalcase voor functions en voids
 maak private variables een underscore.
 
 ![Screenshot 2025-02-26 154254](https://github.com/user-attachments/assets/972ffd54-5815-442f-acc8-1f59809d70c1)
-
-## Klassen
-
-Duidelijke en beschrijvende naam zoals GameManager, InventorySystem.
-
-## Bestandsnaam Conventies
-
-Scenes: PascalCase → MainMenu, LevelOne, GameOverScreen
