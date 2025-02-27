@@ -32,6 +32,12 @@ Hier houden we alles bij.
 
 # Pipeline
 
+[Here](https://github.com/Rutger1111/proef-proeve/wiki/Pipeline)
+
 # Technisch ontwerp
 
+[Here](https://github.com/Rutger1111/proef-proeve/wiki/Technisch-Ontwerp)
+
 # Test footage
+
+[Here](https://github.com/Rutger1111/proef-proeve/wiki/Testfootage)
