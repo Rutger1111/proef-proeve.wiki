@@ -4,6 +4,8 @@ het is een dress up game, waar een outfit word gemaakt door een AI. De samengest
 # Agile Planning:
 hier staat hoe de trello in elkaar zit.
 
+[Here](https://github.com/Rutger1111/proef-proeve/wiki/Agile-Planning-(trello))
+
 # Code convention
 hier staat hoe we onze benamingen doen voor coderen.
 
