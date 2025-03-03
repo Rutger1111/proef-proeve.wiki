@@ -5,9 +5,9 @@ De Dress-Up Game biedt spelers de mogelijkheid om verschillende kledingstukken t
 
 Bij aanvang van het spel krijgt de speler een voorbeeldmodel dat nagemaakt moet worden. Er zijn twee gamemodes:
 
-* **Casual Mode (Singleplayer)** – De speler speelt in een ontspannen omgeving.
-* **Competitieve Mode (Tegen AI)** – De speler strijdt tegen een AI, en degene met de meeste punten wint.
-
+* ** Casual Mode (Singleplayer)** – De speler speelt in een ontspannen omgeving.
+* ** Competitieve Mode (Tegen AI)** – De speler strijdt tegen een AI, en degene met de meeste punten wint.
+* ** Peacefull Mode (zonder tijd en voorbeeld) - 
 De game combineert snelle reflexen met modieuze keuzes, waarbij de speler binnen een beperkte tijd een outfit moet kopiëren om punten te scoren en een highscore te behalen.
 
 ## Gameplay Loop
