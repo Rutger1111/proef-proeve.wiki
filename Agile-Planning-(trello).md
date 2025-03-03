@@ -46,3 +46,6 @@ Aan het einde van de retrospective stellen we de nieuwe sprint backlog samen op 
 * De backlog
 * De feedback van de klant
 * Op basis van de sprint backlog maken we To-Do’s, zodat iedereen een duidelijk overzicht heeft van de uit te voeren taken en de samenwerking soepel verloopt.
+## standup/standown
+* standup is de dagstart, oftewel je legt uit precies wat je verwacht af te hebben eind dag. Bijvoorbeeld:pietje zegt: "ik ga vandaag de bank tekenen van de titlescreen"
+* standown is de dageind, oftewel je zegt precies wat je hebt gedaan. Bijvoorbeeld pietje zegt: "ik heb vandaag de bank en de kat voor de titlescreen afgemaakt"
