@@ -12,7 +12,9 @@ Elke taak bevat een legenda met extra informatie, zoals:
 * Low / Mid / High Priority (lage, gemiddelde of hoge prioriteit)
 
 ## User Story  
-Een user story beschrijft een gewenste functie of verbetering in de game, bekeken vanuit het perspectief van de speler, developer, artist of game designer. 
+Een user story beschrijft een gewenste functie of verbetering in de game, bekeken vanuit het perspectief van de speler, developer, artist of game designer. En ook waarom.
+
+* Bijvoorbeeld: als user wil ik een play button zodat ik kan beginnen met spelen
 
 ![Screenshot 2025-02-27 092304](https://github.com/user-attachments/assets/ee32e1ce-6a43-452c-b204-7590b693def1)
 
