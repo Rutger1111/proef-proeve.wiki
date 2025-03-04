@@ -33,3 +33,6 @@ De outfit moet binnen een beperkte tijd correct worden samengesteld.
 ### **4. Highscore**
 
 Het doel is om een zo hoog mogelijke score te behalen voordat de tijd op is of een fout wordt gemaakt.
+
+## art
+
