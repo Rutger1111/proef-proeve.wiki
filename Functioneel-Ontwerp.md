@@ -30,16 +30,6 @@ De outfit moet binnen een beperkte tijd correct worden samengesteld.
 * Punten worden toegekend op basis van hoe nauwkeurig de outfit overeenkomt met het voorbeeld.
 * Visuele en auditieve feedback motiveert de speler en maakt duidelijk welke onderdelen goed of fout zijn.
 
-### **4. Toenemende Uitdaging**
-
-Naarmate de speler beter presteert, wordt de game moeilijker:
-
-**Minder tijd** om de outfit samen te stellen.
-
-**Complexere outfits**, inclusief meerdere kleuren en patronen.
-
-**Extra afleidingen of beperkingen**, zoals een beperkt aantal beschikbare kledingstukken.
-
-### **5. Highscore**
+### **4. Highscore**
 
 Het doel is om een zo hoog mogelijke score te behalen voordat de tijd op is of een fout wordt gemaakt.
