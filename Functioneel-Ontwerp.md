@@ -36,3 +36,6 @@ Het doel is om een zo hoog mogelijke score te behalen voordat de tijd op is of e
 
 ## art
 
+hier onder staan moodboards en schetsen
+
+[Here](https://github.com/Rutger1111/proef-proeve/wiki/MoadBoard)
