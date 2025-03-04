@@ -1,9 +1,10 @@
 # Rollen:
-* Scrum master: Rutger van de Laar
-* git master: we hebben genoeg communicatie om het niet te hoeven voor nu
+* Scrum master: Renzo Reemer
+* git master: Rutger van de Laar
 * Documentation master: Ruben Kossen
-* Game designer: Renzo Remer
-# dev
+* Game designer: Renzo Reemer
+* dev Lead: Rutger van de Laar
+* art lead: eleonora
 ## Taken
 * pak een userstorie en zet die in doing.
 * maak checklists aan voor todos
