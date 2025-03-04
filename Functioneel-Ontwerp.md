@@ -34,6 +34,14 @@ De outfit moet binnen een beperkte tijd correct worden samengesteld.
 
 Het doel is om een zo hoog mogelijke score te behalen voordat de tijd op is of een fout wordt gemaakt.
 
+## Core GamePlay
+
+* De speler krijgt een outfit te zien die na enkele seconden verdwijnt.
+* De speler moet de outfit zo snel mogelijk namaken.
+* Zodra de kleding wordt ingeleverd, verschijnt direct een nieuwe voorbeeldoutfit om na te maken.
+* Dit proces herhaalt zich totdat de tijd om is.
+* Aan het einde van het spel wordt de highscore weergegeven en kan de speler foto's opslaan van de gemaakte outfits.
+
 ## art
 
 hier onder staan moodboards en schetsen
