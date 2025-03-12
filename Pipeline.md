@@ -16,3 +16,7 @@
 * als het systeem af is bespreek je met iemand en merge je naar main
 
 # Art
+
+Art-wise tonen de moodboards hieronder hoe de game er ongeveer uit zal zien.
+
+[Here](https://github.com/Rutger1111/proef-proeve/wiki/MoodBoard)
