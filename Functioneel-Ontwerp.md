@@ -44,6 +44,6 @@ Het doel is om een zo hoog mogelijke score te behalen voordat de tijd op is of e
 
 ## art
 
-hier onder staan moodboards en schetsen
+Art-wise tonen de moodboards hieronder hoe de game er ongeveer uit zal zien.
 
 [Here](https://github.com/Rutger1111/proef-proeve/wiki/MoodBoard)
